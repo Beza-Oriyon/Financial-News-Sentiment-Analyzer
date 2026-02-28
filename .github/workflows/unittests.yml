@@ -1,0 +1,32 @@
+name: Python Unit Tests
+
+# This tells the GitHub robot WHEN to run. 
+# "Push" means it runs every time you upload code to GitHub.
+on: [push]
+
+jobs:
+  test:
+    # This tells the robot what operating system to use.
+    runs-on: ubuntu-latest 
+
+    steps:
+    # Step 1: The robot copies your code into its system
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    # Step 2: The robot installs Python
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.10'
+
+    # Step 3: The robot installs the libraries we need
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install pytest
+
+    # Step 4: The robot runs our tests to check for errors
+    - name: Run tests
+      run: |
+        pytest tests/

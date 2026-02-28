@@ -1,0 +1,1 @@
+#It is just empty file. In python __init__.py file is used to mark a directory as a Python package. It can be left empty or can contain initialization code for the package. In this case, it is an empty file, which means that the 'notebooks' directory is recognized as a package, but there are no specific initialization actions defined for it.
