@@ -5,3 +5,7 @@ seaborn
 pytest
 nltk
 wordcloud
+TA-Lib
+yfinance
+ipykernel
+jupyter
